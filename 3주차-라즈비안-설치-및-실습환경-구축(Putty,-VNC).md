@@ -14,6 +14,7 @@
 ![image](https://github.com/user-attachments/assets/566ec6ee-47f1-44c4-90ae-c3d590864c0a)
 
 연결이 된 모습
+
 ---
 ## Putty 설정
 1. Putty를 다운로드 받는다.
@@ -42,6 +43,7 @@ Putty를 실행한 모습
 
 5. 6번의 Advanced Option을 선택한다.
 6. A6의 Wayland를 선택한 후 X11을 선택해서 X11 설정을 한다. (원격 화면 전송하는 방식을 기존 방식을 사용하기 위해)
+
 ---
 ## VNC 설정
 ![image](https://github.com/user-attachments/assets/9fcc8b52-b113-4ebd-819e-de566d55f3c8)
