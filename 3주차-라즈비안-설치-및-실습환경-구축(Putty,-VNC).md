@@ -15,5 +15,8 @@
 ---
 ## Putty 설정
 1. Putty를 다운로드 받는다.
+
 ![image](https://github.com/user-attachments/assets/ec812de3-8a4f-4856-bbbf-c23f5843e776)
+
+
 Putty를 실행한 모습
