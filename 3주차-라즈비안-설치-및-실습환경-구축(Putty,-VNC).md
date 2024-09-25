@@ -27,11 +27,13 @@ Putty를 실행한 모습
 ![image](https://github.com/user-attachments/assets/d519dba0-cde5-4f9f-9cda-95333e90dcc3)
 
 입력 후 모습
+
 3. ID에 pi, PW에 raspberry를 입력한다.
 
 ![image](https://github.com/user-attachments/assets/595286dc-1098-4131-8ab9-78bf446f7ab3)
 
 입력 후 모습
+
 4. sudo raspi-config를 입력한다.
 
 ![image](https://github.com/user-attachments/assets/9fcc8b52-b113-4ebd-819e-de566d55f3c8)
