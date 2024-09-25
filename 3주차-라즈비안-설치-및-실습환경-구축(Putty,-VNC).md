@@ -10,7 +10,9 @@
 3. 네트워크 이름을 키트 이름과 같게 바꾼다.
 4. 네트워크 암호를 123456789로 설정한다.
 5. 네트워크 대역을 2.4로 맞춘다.
+
 ![image](https://github.com/user-attachments/assets/566ec6ee-47f1-44c4-90ae-c3d590864c0a)
+
 연결이 된 모습
 ---
 ## Putty 설정
@@ -20,3 +22,8 @@
 
 
 Putty를 실행한 모습
+2. HostName에 모바일 핫스팟에 연결된 라즈베리파이의 IP 주소를 입력한다.
+
+![image](https://github.com/user-attachments/assets/d519dba0-cde5-4f9f-9cda-95333e90dcc3)
+
+입력한 후 모습
