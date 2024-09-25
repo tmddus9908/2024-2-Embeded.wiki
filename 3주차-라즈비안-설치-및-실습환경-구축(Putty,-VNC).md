@@ -12,3 +12,8 @@
 5. 네트워크 대역을 2.4로 맞춘다.
 ![image](https://github.com/user-attachments/assets/566ec6ee-47f1-44c4-90ae-c3d590864c0a)
 연결이 된 모습
+---
+## Putty 설정
+1. Putty를 다운로드 받는다.
+![image](https://github.com/user-attachments/assets/eec34f06-7e05-420d-855e-ea5d8ddcb64d)
+Putty를 실행한 모습
