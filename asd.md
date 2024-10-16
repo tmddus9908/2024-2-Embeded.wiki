@@ -36,6 +36,9 @@ pip3 install adafruit-circuitpython-dht
 sudo apt-get install -y libgpiod-dev
 ```
 
+```
+sudo nano simpletest.py 
+```
 
 1-4 하드웨어 연결
 ![image](https://github.com/user-attachments/assets/637871a2-a4af-4f10-8ddb-127e53373788)
