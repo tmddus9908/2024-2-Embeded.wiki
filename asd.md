@@ -35,10 +35,31 @@ pip3 install adafruit-circuitpython-dht
 ```
 sudo apt-get install -y libgpiod-dev
 ```
-
+파일 생성
 ```
 sudo nano simpletest.py 
 ```
+파일 생성 후 코드 작성 하기
+```
+import time
+import board
+import adafruit_dht
+dhtDevice = adafruit_dht.DHT11(board.D4)
+temperature_c = dhtDevice.temperature        
+temperature_f = temperature_c * (9 / 5) + 32    
+humidity = dhtDevice.humidity
+print("Temp: {:.1f} F / {:.1f} C    Humidity: {}% ".format(temperature_f, temperature_c, humidity))
+time.sleep(2.0)
+```
+![image](https://github.com/user-attachments/assets/637871a2-a4af-4f10-8ddb-127e53373788)
+
 
 1-4 하드웨어 연결
-![image](https://github.com/user-attachments/assets/637871a2-a4af-4f10-8ddb-127e53373788)
+![image](https://github.com/user-attachments/assets/be3401f3-cde2-4ed6-b7dc-0022949aaa8a)
+온습도 센서 VCC : 1번 핀 (3.3v)
+온습도 센서 GND : 6번 핀 (Ground)
+온습도 센서 DAT : GPIO 4 (7번핀)
+
+1-5 결과 화면
+raise RuntimeError("DHT sensor not found, check wiring") 오류로인해 결과 값을 보지 못했습니다. <br>
+추후에 수정하겠습니다.
