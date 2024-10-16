@@ -94,4 +94,7 @@ npm install node-red-node-pi-gpio
 ```
 ![image](https://github.com/user-attachments/assets/b82d0979-4f63-433d-9d1d-f0a0dd3b8160)
 
+2-5 pallete에서  iiot2k/node-red-gpiox 설치
+![image](https://github.com/user-attachments/assets/b5f83357-891d-4656-9d50-d3041bd5831c)
+
 
