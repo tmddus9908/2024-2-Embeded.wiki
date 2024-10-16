@@ -3,7 +3,7 @@
 ```
 sudo apt-get update
 sudo apt-get upgrade 
-
+```
 업데이트 코드
 1-2 python3, pip 설치 -> 라즈비안OS를 풀버전으로 설치하게 되면 node.js, python, node-red 전부 깔려있다.
 확인코드
