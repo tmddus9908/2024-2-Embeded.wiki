@@ -97,4 +97,11 @@ npm install node-red-node-pi-gpio
 2-5 pallete에서  iiot2k/node-red-gpiox 설치
 ![image](https://github.com/user-attachments/assets/b5f83357-891d-4656-9d50-d3041bd5831c)
 
+2-6 전체적인 플로우
+![image](https://github.com/user-attachments/assets/3cf2bc2f-f658-4298-9879-2ff9afe84099)
+
+2-7 실습 사진
+![image](https://github.com/user-attachments/assets/941cf030-b5d8-4cea-8e2d-38d39ec3b07e)
+LED를 제어하는데 실패하여서 추후에 수정하겠습니다.
+
 
