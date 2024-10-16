@@ -23,8 +23,12 @@ sudo python setup.py install 설치가 안된다면 뒤에 --force-pi 붙일 것
 
 오류로인해 가상 환경을 만들고 다시 시도
 ```
+가상환경 만들고 activate 하는 법
 python3 -m venv ~/[venv 이름]
 source ~/[venv 이름]/bin/activate
+```
+라이브러리 설치
+```
 pip3 install adafruit-circuitpython-dht
 ```
 - libgpiod 설치
