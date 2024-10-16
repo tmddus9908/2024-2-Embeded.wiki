@@ -1,3 +1,7 @@
+# 목차
+    - DHT11실습
+    - Node-Red 설치 및 실습
+
 ---
 1-1 라즈베리파이 운영체제 업데이트 및 업그레이드
 ```
@@ -63,3 +67,28 @@ time.sleep(2.0)
 1-5 결과 화면
 raise RuntimeError("DHT sensor not found, check wiring") 오류로인해 결과 값을 보지 못했습니다. <br>
 추후에 수정하겠습니다.
+---
+2. Node-Red 실습
+
+2-1 패키지 목록 업데이트
+```
+sudo apt-get update
+```
+
+2-2 최신 Node.js와 Node-RED 설치
+```
+bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)"
+```
+![image](https://github.com/user-attachments/assets/3ad19523-e9ef-4cf2-94d0-dc7bdce9c9f5)
+
+2-3 Node-Red 실행
+```
+node-red
+```
+2-4 node-pi-gpio 설치
+```
+npm install node-red-node-pi-gpio
+```
+![image](https://github.com/user-attachments/assets/b82d0979-4f63-433d-9d1d-f0a0dd3b8160)
+
+
