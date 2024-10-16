@@ -68,6 +68,7 @@ time.sleep(2.0)
 raise RuntimeError("DHT sensor not found, check wiring") 오류로인해 결과 값을 보지 못했습니다. <br>
 추후에 수정하겠습니다.
 ---
+---
 2. Node-Red 실습
 
 2-1 패키지 목록 업데이트
