@@ -65,9 +65,9 @@ time.sleep(2.0)
 온습도 센서 DAT : GPIO 4 (7번핀)
 
 1-5 결과 화면
-raise RuntimeError("DHT sensor not found, check wiring") 오류로인해 결과 값을 보지 못했습니다. <br>
+raise RuntimeError("DHT sensor not found, check wiring") 오류로인해 결과 값을 보지 못했습니다.
+
 추후에 수정하겠습니다.
----
 ---
 2. Node-Red 실습
 
