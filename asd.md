@@ -17,13 +17,21 @@ python -V
 ```
 git clone https://github.com/adafruit/Adafruit_Python_DHT.git
 cd Adafruit_Python_DHT
-sudo python setup.py install 
+sudo python setup.py install 설치가 안된다면 뒤에 --force-pi 붙일 것
+```
+![image](https://github.com/user-attachments/assets/302a3145-cfe0-4198-9666-c72d5b5f1630)
+
+오류로인해 가상 환경을 만들고 다시 시도
+```
+python3 -m venv ~/[venv 이름]
+source ~/[venv 이름]/bin/activate
+pip3 install adafruit-circuitpython-dht
 ```
 - libgpiod 설치
 ```
 sudo apt-get install -y libgpiod-dev
 ```
-![image](https://github.com/user-attachments/assets/302a3145-cfe0-4198-9666-c72d5b5f1630)
+
 
 1-4 하드웨어 연결
 ![image](https://github.com/user-attachments/assets/637871a2-a4af-4f10-8ddb-127e53373788)
