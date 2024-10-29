@@ -67,6 +67,7 @@ sudo pip3 install adafruit-blinka --break-system-packages
 ```
 
 1-9 설치 후 재실행
+<br/>
 ![image](https://github.com/user-attachments/assets/a3d8cbfd-c069-4ec6-8b59-dac283cb3647)
 <br/>
 ModuleNotFoundError: No module named 'adafruit_dht' 오류는 adafruit_dht 모듈이 설치되지 않았을 때 발생한다고한다. 이를 해결하기 위해서는 adafruit-circuitpython-dht 패키지를 설치해야 한다.
@@ -79,6 +80,7 @@ sudo apt install libgpiod-dev
 ```
 
 1-11 재실행
+<br/>
 ![image](https://github.com/user-attachments/assets/588b5a51-6a04-4c9c-813d-ca093ca1aa1d)
 <br/>
 실행이 되는 모습
