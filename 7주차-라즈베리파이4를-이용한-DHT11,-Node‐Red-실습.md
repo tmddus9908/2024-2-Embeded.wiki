@@ -56,9 +56,11 @@ simpletest.py 파일을 만들고 소스코드를 넣는다. 저장 후 컨트�
 ![image](https://github.com/user-attachments/assets/93f50087-dfe2-4766-a1c8-8b8d13c4b1df)
 <br/>
 온습도 센서 VCC : 2번 핀 (5v)
+<br/>
 온습도 센서 GND : 7번 핀 (GPIO 4)
+<br/>
 온습도 센서 DAT : GPIO 4 (GND)
-
+<br/>
 1-8 파이썬 파일 실행하기
 ```
 sudo python3 simpletest.py
