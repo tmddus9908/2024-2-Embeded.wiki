@@ -33,7 +33,7 @@ sudo pip3 install adafruit-circuitpython-dht
 ```
 
 ![image](https://github.com/user-attachments/assets/8af5fea5-cefc-4aa3-93b3-73e8f5dff610)
-</br>
+<br/>
 오류로 인해 가상환경에서 작업
 
 1-5 가상환경 만드는법 
@@ -49,7 +49,7 @@ source ~/myenv/bin/activate
 sudo nano simpletest.py
 ```
 ![image](https://github.com/user-attachments/assets/183482b0-809c-4cce-bb42-1ac0d0e1df78)
-</br>
+<br/>
 simpletest.py 파일을 만들고 소스코드를 넣는다. 저장 후 컨트롤 X를 눌러서 빠져나온다.
 
 1-7 파이썬 파일 실행하기
@@ -57,7 +57,7 @@ simpletest.py 파일을 만들고 소스코드를 넣는다. 저장 후 컨트�
 sudo python3 simpletest.py
 ```
 ![image](https://github.com/user-attachments/assets/14711e9b-86fb-4aa2-af34-2d758c0fe830)
-</br>
+<br/>
 오류가 나서 검색을 해보니 board 모듈이 설치되지 않았을 때 발생한다고 한다.
 board 모듈은 adafruit-circuitpython-dht 라이브러리에서 사용하는 필수 모듈로, adafruit-blinka 패키지에 포함되어 있다.
 
@@ -68,7 +68,7 @@ sudo pip3 install adafruit-blinka --break-system-packages
 
 1-9 설치 후 재실행
 ![image](https://github.com/user-attachments/assets/a3d8cbfd-c069-4ec6-8b59-dac283cb3647)
-</br>
+<br/>
 ModuleNotFoundError: No module named 'adafruit_dht' 오류는 adafruit_dht 모듈이 설치되지 않았을 때 발생한다고한다. 이를 해결하기 위해서는 adafruit-circuitpython-dht 패키지를 설치해야 한다.
 
 1-10 adafruit-circuitpython-dht 설치
@@ -80,6 +80,6 @@ sudo apt install libgpiod-dev
 
 1-11 재실행
 ![image](https://github.com/user-attachments/assets/588b5a51-6a04-4c9c-813d-ca093ca1aa1d)
-</br>
+<br/>
 실행이 되는 모습
 
