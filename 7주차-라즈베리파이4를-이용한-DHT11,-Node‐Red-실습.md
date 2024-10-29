@@ -61,6 +61,7 @@ simpletest.py 파일을 만들고 소스코드를 넣는다. 저장 후 컨트�
 <br/>
 온습도 센서 DAT : GPIO 4 (GND)
 <br/>
+
 1-8 파이썬 파일 실행하기
 ```
 sudo python3 simpletest.py
