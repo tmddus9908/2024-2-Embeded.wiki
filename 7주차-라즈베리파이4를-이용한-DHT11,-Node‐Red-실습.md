@@ -52,7 +52,14 @@ sudo nano simpletest.py
 <br/>
 simpletest.py 파일을 만들고 소스코드를 넣는다. 저장 후 컨트롤 X를 눌러서 빠져나온다.
 
-1-7 파이썬 파일 실행하기
+1-7 하드웨어 연결
+![image](https://github.com/user-attachments/assets/93f50087-dfe2-4766-a1c8-8b8d13c4b1df)
+<br/>
+온습도 센서 VCC : 2번 핀 (5v)
+온습도 센서 GND : 7번 핀 (GPIO 4)
+온습도 센서 DAT : GPIO 4 (GND)
+
+1-8 파이썬 파일 실행하기
 ```
 sudo python3 simpletest.py
 ```
@@ -62,12 +69,12 @@ sudo python3 simpletest.py
 <br/>
 board 모듈은 adafruit-circuitpython-dht 라이브러리에서 사용하는 필수 모듈로, adafruit-blinka 패키지에 포함되어 있다.
 
-1-8 adafruit-blinka 설치
+1-9 adafruit-blinka 설치
 ```
 sudo pip3 install adafruit-blinka --break-system-packages
 ```
 
-1-9 설치 후 재실행
+1-10 설치 후 재실행
 <br/>
 ![image](https://github.com/user-attachments/assets/a3d8cbfd-c069-4ec6-8b59-dac283cb3647)
 <br/>
@@ -75,14 +82,14 @@ ModuleNotFoundError: No module named 'adafruit_dht' 오류는 adafruit_dht 모�
 <br/>
 이를 해결하기 위해서는 adafruit-circuitpython-dht 패키지를 설치해야 한다.
 
-1-10 adafruit-circuitpython-dht 설치
+1-11 adafruit-circuitpython-dht 설치
 ```
 sudo pip3 install adafruit-circuitpython-dht --break-system-packages
 adafruit-circuitpython-dht 설치 후  libgpiod도 설치하였다.
 sudo apt install libgpiod-dev
 ```
 
-1-11 재실행
+1-12 재실행
 <br/>
 ![image](https://github.com/user-attachments/assets/588b5a51-6a04-4c9c-813d-ca093ca1aa1d)
 <br/>
