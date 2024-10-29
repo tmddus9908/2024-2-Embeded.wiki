@@ -59,6 +59,7 @@ sudo python3 simpletest.py
 ![image](https://github.com/user-attachments/assets/14711e9b-86fb-4aa2-af34-2d758c0fe830)
 <br/>
 오류가 나서 검색을 해보니 board 모듈이 설치되지 않았을 때 발생한다고 한다.
+<br/>
 board 모듈은 adafruit-circuitpython-dht 라이브러리에서 사용하는 필수 모듈로, adafruit-blinka 패키지에 포함되어 있다.
 
 1-8 adafruit-blinka 설치
@@ -70,7 +71,9 @@ sudo pip3 install adafruit-blinka --break-system-packages
 <br/>
 ![image](https://github.com/user-attachments/assets/a3d8cbfd-c069-4ec6-8b59-dac283cb3647)
 <br/>
-ModuleNotFoundError: No module named 'adafruit_dht' 오류는 adafruit_dht 모듈이 설치되지 않았을 때 발생한다고한다. 이를 해결하기 위해서는 adafruit-circuitpython-dht 패키지를 설치해야 한다.
+ModuleNotFoundError: No module named 'adafruit_dht' 오류는 adafruit_dht 모듈이 설치되지 않았을 때 발생한다고한다. 
+<br/>
+이를 해결하기 위해서는 adafruit-circuitpython-dht 패키지를 설치해야 한다.
 
 1-10 adafruit-circuitpython-dht 설치
 ```
