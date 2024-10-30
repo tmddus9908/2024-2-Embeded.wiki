@@ -67,7 +67,7 @@ time.sleep(2.0)
 1-5 결과 화면
 raise RuntimeError("DHT sensor not found, check wiring") 오류로인해 결과 값을 보지 못했습니다.
 
-추후에 수정하겠습니다.
+추후에 수정하겠습니다.(7주차에 수정하였습니다)
 
 
 ---
@@ -102,6 +102,6 @@ npm install node-red-node-pi-gpio
 
 2-7 실습 사진
 ![image](https://github.com/user-attachments/assets/941cf030-b5d8-4cea-8e2d-38d39ec3b07e)
-LED를 제어하는데 실패하여서 추후에 수정하겠습니다.
+LED를 제어하는데 실패하여서 추후에 수정하겠습니다. (7주차에서 수정하였습니다)
 
 
