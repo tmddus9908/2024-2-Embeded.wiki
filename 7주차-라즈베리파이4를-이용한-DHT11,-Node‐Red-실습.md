@@ -114,5 +114,5 @@ node-red
 - 관리자 권한 실행
 - GPIO 모듈 재설치
 - Node.js 재설치
-- Node-Red 재설치
+- Node-Red 재설치<br/>
 4가지 방법을 시도해봤지만 제어하는데 실패하였음
