@@ -98,3 +98,21 @@ sudo apt install libgpiod-dev
 <br/>
 실행이 되는 모습
 
+2-1 Node-Red 실행(지난주차에 설치를 다 하였음)
+```
+node-red
+```
+2-2 inject, out-GPIO, rpi-gpio out을 사용<br/>
+![image](https://github.com/user-attachments/assets/b36dce50-3bef-43fb-ae67-c398d11d9ff5)
+<br/>
+
+2-3 LED 점등 사진<br/>
+![image](https://github.com/user-attachments/assets/85563db9-949e-4953-be91-73e8f1a2e9ea)
+<br/>
+
+2-4 out-GPIO의 chip error로 인해 LED 점등 제어 불가
+- 관리자 권한 실행
+- GPIO 모듈 재설치
+- Node.js 재설치
+- Node-Red 재설치
+4가지 방법을 시도해봤지만 제어하는데 실패하였음
