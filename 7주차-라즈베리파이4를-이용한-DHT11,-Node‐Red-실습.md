@@ -116,3 +116,11 @@ node-red
 - Node.js 재설치
 - Node-Red 재설치<br/>
 4가지 방법을 시도해봤지만 제어하는데 실패하였음
+
+2-5 DHT11과 Node-Red 연결
+<br/> 전체적인 플로우<br/>
+![image](https://github.com/user-attachments/assets/36230770-5c36-40d9-a649-891e413a2eed)
+<br/>
+결과<br/>
+![image](https://github.com/user-attachments/assets/2cba7c85-300c-4da1-9e44-ca2dbd226698)
+
