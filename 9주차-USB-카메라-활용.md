@@ -12,11 +12,11 @@
 ```
 lsusb
 ```
-<br/>
-![image](https://github.com/user-attachments/assets/8913edc2-42aa-42a3-b6c1-61bb6f5d8e87)
+
+![image](https://github.com/user-attachments/assets/3af66088-3442-4aa3-8510-857f3b5d1063)
 <br/>
 1-3 팔레트 매니저에서 node-red-contrib-usbcamera 설치
-<br/>
+
 ![image](https://github.com/user-attachments/assets/b4bad9d5-0717-4350-9041-31cd44693bdd)
 <br/>
 
