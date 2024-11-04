@@ -86,5 +86,5 @@ select * from collect_data;
 1-12 dht11_readings 테이블을 생성하고 만든 전체적인 플로우
 ![image](https://github.com/user-attachments/assets/2b0372a8-3e6f-4037-8650-e37a47d9af00)
 <br/>
-![image](https://github.com/user-attachments/assets/9dae1c71-fbc6-42dd-90c8-10d0a52392e2)
-<br/> Node-Red에서는 Debug가 잘찍히지만 커맨드에서는 값이 NULL로 나왔습니다. 추후에 수정하겠습니다.
+![image](https://github.com/user-attachments/assets/653493b2-d8ef-4672-b824-7d3c30e448f4)
+
