@@ -21,13 +21,16 @@ lsusb
 <br/>
 
 1-4 팔레트 매니저에서 node-red-contrib-image-output 설치
+<br/>
 ![image](https://github.com/user-attachments/assets/e62863ac-0a74-402f-bf7c-6283c6594b71)
 <br/>
 
 1-5 카메라 노드 File Mode buffer로 변경
+<br/>
 ![image](https://github.com/user-attachments/assets/9e020091-5cf3-4725-bd3b-1be1b01b8721)
 <br/>
 
 1-6 전체적인 플로우 및 성공 사진
+<br/>
 ![image](https://github.com/user-attachments/assets/31c09617-129f-4a35-935e-d00d3115b6a1)
 <br/>
