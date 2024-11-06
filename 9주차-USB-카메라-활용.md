@@ -46,6 +46,7 @@ syntax highlight HTML로 변경 및 스크립트 정의
 <br/>
 
 1-8 두번째 템플릿 노드 그룹을 기존에 설정 해놓은 그룹으로 변경
+<br/>
 ![image](https://github.com/user-attachments/assets/da6badb7-fe43-4854-890e-19428200e6c2)
 <br/>
 
