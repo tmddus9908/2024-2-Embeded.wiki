@@ -1,4 +1,4 @@
-#목차
+# 목차
 1. USB 카메라 Node-red 활용
 
 ---
@@ -45,12 +45,12 @@ syntax highlight HTML로 변경 및 스크립트 정의
 ![image](https://github.com/user-attachments/assets/f1a34a4a-2894-4702-9cac-309fc6ad2302)
 <br/>
 
-1-8 두번째 템플릿 노드 그룹을 기존에 설정 해놓은 그룹으로 변경
+1-9 두번째 템플릿 노드 그룹을 기존에 설정 해놓은 그룹으로 변경
 <br/>
 ![image](https://github.com/user-attachments/assets/da6badb7-fe43-4854-890e-19428200e6c2)
 <br/>
 
-1-9 전체적인 플로우 및 성공 사진
+1-10 전체적인 플로우 및 성공 사진
 <br/>
 ![image](https://github.com/user-attachments/assets/a040b7e1-9f49-497f-92dd-b9d3549ccb32)
 ![image](https://github.com/user-attachments/assets/da5ca155-75a9-40ed-9d7d-43d0d4100a3a)
