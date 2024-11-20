@@ -21,7 +21,6 @@
 * MCP3008은 아날로그 값을 디지털 값으로 변환하여 라즈베리파이에 넣어주는 역할을 도와준다.
 
 # 회로도
-<br/>
 ![image](https://github.com/user-attachments/assets/33865bbd-df74-4f03-a549-57b513cb89e7)
 <br/>
 
